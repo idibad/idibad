@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Ibad Shalmany — Full-Stack Web Developer">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <radialGradient id="glow-primary-light" cx="84%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-secondary-light" cx="12%" cy="88%" r="40%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#0F172A" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="frame-clip-light">
+      <rect x="0.5" y="0.5" width="1199" height="279" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip-light)">
+    <rect width="1200" height="280" fill="url(#bg-light)"/>
+    <rect width="1200" height="280" fill="url(#grid-light)"/>
+    <rect width="1200" height="280" fill="url(#glow-primary-light)"/>
+    <rect width="1200" height="280" fill="url(#glow-secondary-light)"/>
+
+    <rect x="0" y="0" width="520" height="2.5" fill="url(#accent-line-light)"/>
+
+    <!-- Left Editorial Content -->
+    <g transform="translate(60, 48)">
+      <rect x="0" y="0" width="232" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#0D9488"/>
+      <text x="30" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#475569">FULL-STACK DEVELOPER</text>
+
+      <text x="0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2" fill="#0F172A">Ibad Shalmany</text>
+
+      <text x="0" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">Building production web platforms, agency systems,</text>
+      <text x="0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">and fast, high-converting client applications.</text>
+
+      <g transform="translate(0, 178)">
+        <rect x="0" y="0" width="44" height="2" rx="1" fill="#0284C7"/>
+        <text x="58" y="5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="0.5" fill="#64748B">@idibad  ·  Web Platforms  ·  APIs  ·  Modern UI</text>
+      </g>
+    </g>
+
+    <!-- Right Architectural Stack Card -->
+    <g transform="translate(780, 46)">
+      <rect x="0" y="0" width="360" height="188" rx="12" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1"/>
+      <circle cx="20" cy="20" r="4" fill="#CBD5E1"/>
+      <circle cx="34" cy="20" r="4" fill="#CBD5E1"/>
+      <circle cx="48" cy="20" r="4" fill="#CBD5E1"/>
+      <text x="340" y="24" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748B">stack.config</text>
+      <line x1="0" y1="38" x2="360" y2="38" stroke="#E2E8F0" stroke-width="1"/>
+
+      <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+        <text x="20" y="68" fill="#64748B">backend</text>
+        <text x="108" y="68" fill="#0F172A">PHP · Laravel · Node.js</text>
+
+        <text x="20" y="100" fill="#64748B">frontend</text>
+        <text x="108" y="100" fill="#0F172A">TypeScript · Next.js · Vue</text>
+
+        <text x="20" y="132" fill="#64748B">data</text>
+        <text x="108" y="132" fill="#0F172A">MySQL · SQLite · Firebase</text>
+
+        <text x="20" y="164" fill="#64748B">focus</text>
+        <text x="108" y="164" fill="#0284C7">CRM · LMS · SaaS · SEO</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+</svg>
